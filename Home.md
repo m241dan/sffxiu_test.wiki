@@ -1,4 +1,5 @@
-Welcome to the wiki for the Super Final Fantasy Unlimited (SFFXIU) test realm!
+# Super Final Fantasy Unlimited (SFFXIU)
+Welcome to the wiki for the SFFXIU test realm!
 
 The concept of SFFXIU is be the first true FFXI private server mod. Our approach is to allow for nearly unlimited character development and an ever evolving world map with players being at the center of that evolution! This test realm will focus on the character development systems that will be part of our first official release. 
 
