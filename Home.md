@@ -6,10 +6,10 @@ The concept of SFFXIU is be the first true FFXI private server mod. Our approach
 We need your help to allow test and adjust the code we have written so far. If you click on the "Issues" tab above, you will be brought to our ticketing system for reporting found bugs, general ideas, or ideas for changing existing systems. In your testing, we would like you to please refrain from telling us what "retail" systems are broken / missing. At present, we are only interested in getting feedback on the specific changes we have made. We also hope you enjoy getting to play a very different version of FFXI!
 
 
-[Getting started(detailed guide for setup)]() 
-  - TL;DR ip address 192.99.166.60
+[Getting started(detailed guide for setup)](https://github.com/m241dan/sffxiu_test/wiki/Getting_Started) 
+  - TL;DR for veterans: ip address 192.99.166.60
 
-[Changes]()
+[Changes](https://github.com/m241dan/sffxiu_test/wiki/Changes)
   - [Leveling]()
   - [Available Commands]()
   - ["DSP" Changes]()
