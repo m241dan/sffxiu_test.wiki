@@ -9,8 +9,8 @@ We need your help to allow test and adjust the code we have written so far. If y
 [Getting started(detailed guide for setup)](https://github.com/m241dan/sffxiu_test/wiki/Getting-Started) 
   - TL;DR for veterans: ip address 192.99.166.60
 
-[Changes](https://github.com/m241dan/sffxiu_test/wiki/Changes#test)
-  - [Character Development]()
+[Changes](https://github.com/m241dan/sffxiu_test/wiki/Changes)
+  - [Character Development](https://github.com/m241dan/sffxiu_test/wiki/Changes#test)
   - [Available Commands]()
   - ["DSP" Changes]()
   - [Test Specific Changes]()
