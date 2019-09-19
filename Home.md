@@ -10,7 +10,7 @@ We need your help to allow test and adjust the code we have written so far. If y
   - TL;DR for veterans: ip address 192.99.166.60
 
 [Changes](https://github.com/m241dan/sffxiu_test/wiki/Changes)
-  - [Leveling]()
+  - [Character Development]()
   - [Available Commands]()
   - ["DSP" Changes]()
   - [Test Specific Changes]()
